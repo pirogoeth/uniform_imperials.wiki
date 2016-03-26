@@ -1,0 +1,25 @@
+Development Resources
+=====================
+
+Projects to aid in documentation writing:
+- [Abricotine](https://github.com/brrd/Abricotine)
+
+
+Resources for future project features:
+- [SwingFx](http://www.swingfx.ch/) ([source](https://github.com/spreiter301/Twinkle))
+
+
+Resources for researching message brokers:
+- [Enterprise Integration Patterns | Message Brokerage](http://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageBroker.html)
+- [Performance Comparison: RabbitMQ, ZeroMQ, Apache Qpid](http://stackoverflow.com/questions/7921324/performance-comparison-between-zeromq-rabbitmq-and-apache-qpid)
+- [Dzone / Integration Zone](https://dzone.com/articles/exploring-message-brokers)
+
+
+Message broker options:
+- [Redis](https://redis.io)
+- [ZeroMQ](http://zeromq.org/)
+
+
+Learning about Android Push Notifications:
+- [Google Cloud Messaging](https://developers.google.com/cloud-messaging/)
+- [Integrate Cloud Messaging on Android](http://developer.android.com/distribute/engage/gcm.html)
