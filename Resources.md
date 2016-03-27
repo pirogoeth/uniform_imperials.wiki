@@ -3,7 +3,7 @@ Development Resources
 
 Projects to aid in documentation writing:
 - [Abricotine](https://github.com/brrd/Abricotine)
-- [Daring Fireball](https://daringfireball.net/projects/markdown/)
+- [Daring Fireball](https://daringfireball.net/projects/markdown/) Markdown info
 
 Resources for future project features:
 - [SwingFx](http://www.swingfx.ch/) ([source](https://github.com/spreiter301/Twinkle))
