@@ -5,6 +5,7 @@ Projects to aid in documentation writing:
 - [Abricotine](https://github.com/brrd/Abricotine)
 - [Daring Fireball](https://daringfireball.net/projects/markdown/), Markdown info
 
+
 Resources for future project features:
 - [SwingFx](http://www.swingfx.ch/) ([source](https://github.com/spreiter301/Twinkle))
 
@@ -23,3 +24,7 @@ Message broker options:
 Learning about Android Push Notifications:
 - [Google Cloud Messaging](https://developers.google.com/cloud-messaging/)
 - [Integrate Cloud Messaging on Android](http://developer.android.com/distribute/engage/gcm.html)
+
+
+Resources for finding additional libraries:
+- [Android Arsenal](https://android-arsenal.com/)
