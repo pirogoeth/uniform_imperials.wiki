@@ -1,6 +1,10 @@
 Development Resources
 =====================
 
+Emulator Alternative:
+- [Genymotion](https://www.genymotion.com)
+
+
 Projects to aid in documentation writing:
 - [Abricotine](https://github.com/brrd/Abricotine)
 - [Daring Fireball](https://daringfireball.net/projects/markdown/), Markdown info
