@@ -36,3 +36,7 @@ Resources for finding additional libraries:
 
 Design Resources:
 - [Fragment Nav Drawer](https://github.com/codepath/android_guides/wiki/Fragment-Navigation-Drawer)
+
+
+Simple, key-based encryption:
+- [AES256](http://stackoverflow.com/questions/6788018/android-encryption-decryption-with-aes)
