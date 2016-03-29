@@ -28,3 +28,7 @@ Learning about Android Push Notifications:
 
 Resources for finding additional libraries:
 - [Android Arsenal](https://android-arsenal.com/)
+
+
+Design Resources:
+- [Fragment Nav Drawer](https://github.com/codepath/android_guides/wiki/Fragment-Navigation-Drawer)
