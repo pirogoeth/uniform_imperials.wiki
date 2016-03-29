@@ -40,3 +40,4 @@ Design Resources:
 
 Simple, key-based encryption:
 - [AES256](http://stackoverflow.com/questions/6788018/android-encryption-decryption-with-aes)
+- [Facebook's Conceal](http://facebook.github.io/conceal/)
