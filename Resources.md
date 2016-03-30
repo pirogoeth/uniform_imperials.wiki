@@ -25,6 +25,10 @@ Message broker options:
 - [ZeroMQ](http://zeromq.org/)
 
 
+Database ORM options:
+- [Requery](https://github.com/requery/requery)
+
+
 Learning about Android Push Notifications:
 - [Google Cloud Messaging](https://developers.google.com/cloud-messaging/)
 - [Integrate Cloud Messaging on Android](http://developer.android.com/distribute/engage/gcm.html)
@@ -38,6 +42,7 @@ Design Resources:
 - [Fragment Nav Drawer](https://github.com/codepath/android_guides/wiki/Fragment-Navigation-Drawer)
 - [Fragments Intro](http://www.vogella.com/tutorials/AndroidFragments/article.html#fragments)
 - [Material Lists and Cards](http://developer.android.com/training/material/lists-cards.html)
+
 
 Simple, key-based encryption:
 - [AES256](http://stackoverflow.com/questions/6788018/android-encryption-decryption-with-aes)
