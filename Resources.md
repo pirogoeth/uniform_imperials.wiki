@@ -1,5 +1,8 @@
 Development Resources
 =====================
+Android Studio:
+- [Android Studio] (http://developer.android.com/tools/studio/index.html) also, has info on: Project Structure, Gradle Build System, Debug and Profile Tools
+
 Debugging in Android Studio:
 - [ADB Wifi] (https://github.com/pedrovgs/AndroidWiFiADB) 
 - [ADB Wifi Play Store App] (https://play.google.com/store/apps/details?id=com.ttxapps.wifiadb&hl=en)
