@@ -49,7 +49,9 @@ Design Resources:
 - [Fragments Intro](http://www.vogella.com/tutorials/AndroidFragments/article.html#fragments)
 - [Material Lists and Cards](http://developer.android.com/training/material/lists-cards.html)
 - [Coolors, color schemes](https://coolors.com)
-- [Paletton, color schemes] (http://paletton.com) View all combination of a scheme and dl hex values
+- [Paletton, color schemes](http://paletton.com) -- View all combination of a scheme and dl hex values
+- [JJSearchViewAnim](https://github.com/android-cjj/JJSearchViewAnim) -- Would be useful for search panes (devices, apps, history)
+- [FlexLayout](https://github.com/mmin18/FlexLayout) -- Could possibly make view design considerably easier
 
 Simple, key-based encryption:
 - [AES256](http://stackoverflow.com/questions/6788018/android-encryption-decryption-with-aes)
