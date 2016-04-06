@@ -1,5 +1,8 @@
 Development Resources
 =====================
+Debugging in Android Studio:
+- [ADB Wifi] (https://github.com/pedrovgs/AndroidWiFiADB) 
+- [ADB Wifi Play Store App] (https://play.google.com/store/apps/details?id=com.ttxapps.wifiadb&hl=en)
 
 Emulator Alternative:
 - [Genymotion](https://www.genymotion.com)
@@ -42,7 +45,8 @@ Design Resources:
 - [Fragment Nav Drawer](https://github.com/codepath/android_guides/wiki/Fragment-Navigation-Drawer)
 - [Fragments Intro](http://www.vogella.com/tutorials/AndroidFragments/article.html#fragments)
 - [Material Lists and Cards](http://developer.android.com/training/material/lists-cards.html)
-
+- [Coolors, color schemes](https://coolors.com)
+- [Paletton, color schemes] (http://paletton.com) View all combination of a scheme and dl hex values
 
 Simple, key-based encryption:
 - [AES256](http://stackoverflow.com/questions/6788018/android-encryption-decryption-with-aes)
