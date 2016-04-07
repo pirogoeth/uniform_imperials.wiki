@@ -5,6 +5,7 @@ APIs:
 - [Sharing data with other apps] (https://android.googlesource.com/platform/development/+/master/samples/ReceiveShareDemo/src/com/example/android/receiveshare/ReceiveShare.java)
 - [Barcode Scanner Library](https://github.com/dm77/barcodescanner)
 - [Camera] (https://developer.android.com/training/camera/cameradirect.html)
+- [XML Templates] (https://android.googlesource.com/platform/development/+/master/tools/templates/)
 
 Android Studio:
 - [Android Studio](http://developer.android.com/tools/studio/index.html) -- also has info on: Project Structure, Gradle Build System, Debug and Profile Tools
