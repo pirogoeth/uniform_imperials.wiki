@@ -2,7 +2,7 @@ Development Resources
 =====================
 API's:
 - [Samples] (https://android.googlesource.com/platform/development/+/master/samples)
-
+- [Sharing data with other apps] (https://android.googlesource.com/platform/development/+/master/samples/ReceiveShareDemo/src/com/example/android/receiveshare/ReceiveShare.java)
 
 Android Studio:
 - [Android Studio](http://developer.android.com/tools/studio/index.html) -- also has info on: Project Structure, Gradle Build System, Debug and Profile Tools
