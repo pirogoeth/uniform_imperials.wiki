@@ -20,7 +20,7 @@ Projects to aid in documentation writing:
 
 Resources for future project features:
 - [SwingFx](http://www.swingfx.ch/) ([source](https://github.com/spreiter301/Twinkle))
-
+- [UML2.0] (http://www.agilemodeling.com/essays/umlDiagrams.htm)
 
 Resources for researching message brokers:
 - [Enterprise Integration Patterns | Message Brokerage](http://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageBroker.html)
