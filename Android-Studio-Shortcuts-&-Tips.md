@@ -4,6 +4,7 @@ Tips:
 - [Basic and very useful] (http://developer.android.com/sdk/installing/studio-tips.html)
 - [short list of commands some dups from below] (https://gautam.io/work/android_studio_shortcuts/)
 
+[Reference Card] (https://resources.jetbrains.com/assets/products/intellij-idea/IntelliJIDEA_ReferenceCard.pdf)
 Navigation Shortcuts: 
 - Go to class:	 			Ctrl + N
 - Go to file:				Ctrl + Shift + N
