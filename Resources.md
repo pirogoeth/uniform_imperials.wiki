@@ -6,7 +6,7 @@ APIs:
 - [Barcode Scanner Library](https://github.com/dm77/barcodescanner)
 - [Camera] (https://developer.android.com/training/camera/cameradirect.html)
 - [XML Templates] (https://android.googlesource.com/platform/development/+/master/tools/templates/)
-
+- [Operation feedback] (http://developer.android.com/guide/topics/ui/notifiers/toasts.html)
 Android Studio:
 - [Android Studio](http://developer.android.com/tools/studio/index.html) -- also has info on: Project Structure, Gradle Build System, Debug and Profile Tools
 
