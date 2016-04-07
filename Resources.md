@@ -1,8 +1,11 @@
 Development Resources
 =====================
+API's:
+- [Samples] (https://android.googlesource.com/platform/development/+/master/samples)
+
+
 Android Studio:
 - [Android Studio](http://developer.android.com/tools/studio/index.html) -- also has info on: Project Structure, Gradle Build System, Debug and Profile Tools
-
 
 Debugging in Android Studio:
 - [ADB Wifi](https://github.com/pedrovgs/AndroidWiFiADB) 
@@ -17,10 +20,10 @@ Projects to aid in documentation writing:
 - [Abricotine](https://github.com/brrd/Abricotine)
 - [Daring Fireball](https://daringfireball.net/projects/markdown/), Markdown info
 
-
 Resources for future project features:
 - [SwingFx](http://www.swingfx.ch/) ([source](https://github.com/spreiter301/Twinkle))
 - [UML2.0] (http://www.agilemodeling.com/essays/umlDiagrams.htm)
+
 
 Resources for researching message brokers:
 - [Enterprise Integration Patterns | Message Brokerage](http://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageBroker.html)
