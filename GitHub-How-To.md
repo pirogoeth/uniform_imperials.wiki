@@ -18,7 +18,7 @@ Once an issue or pull request is assigned to someone, you can find items based o
 Issues (also includes tasks) & Milestones:
 - [Master Issues] (https://guides.github.com/features/issues/)
 - [Video] (https://www.youtube.com/watch?v=9SZSHGA95x4)
-- [ADB Wifi Play Store App](https://play.google.com/store/apps/deta
+
 
 Markdown:
 - [Mastering Markdown] (https://guides.github.com/features/mastering-markdown/)
