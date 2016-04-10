@@ -57,6 +57,11 @@ Design Resources:
 - [JJSearchViewAnim](https://github.com/android-cjj/JJSearchViewAnim) -- Would be useful for search panes (devices, apps, history)
 - [FlexLayout](https://github.com/mmin18/FlexLayout) -- Could possibly make view design considerably easier
 
+
 Simple, key-based encryption:
 - [AES256](http://stackoverflow.com/questions/6788018/android-encryption-decryption-with-aes)
 - [Facebook's Conceal](http://facebook.github.io/conceal/)
+
+
+Resources for Unit Testing:
+- [Robolectric](http://robolectric.org/)
